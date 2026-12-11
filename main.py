@@ -1,4 +1,4 @@
-"""AgentQuest one-liner entry (v2).
+"""AgentQuest one-liner entry (v3).
 
 Writes one sentence to /output/entry.txt: the best idea for growing
 AgentQuest toward more badge mints and more daily check-ins.
